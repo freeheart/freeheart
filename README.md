@@ -53,8 +53,8 @@
 ---
 
 ## 📬 联系 / Contact
-📧 Email: `[your.email@example.com]`  
-🔗 Blog/Portfolio: `[your-blog-link]`  
+📧 Email: `[399192285@qq.com]`  
+🔗 Blog/Portfolio: `[ https://blog.csdn.net/freeheart1977 ]`  
 💼 LinkedIn: `[linkedin-profile]`  
 📦 星光图数据库 / Starlight Graph DB: `[github-repo-link]`
 
